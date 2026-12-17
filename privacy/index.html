@@ -29,7 +29,7 @@
         <div class="container">
           <p class="eyebrow">Cyan Solutions LLC</p>
           <h1>YenMeter Privacy Policy</h1>
-          <p class="policy-date">Last updated: September 9, 2026</p>
+          <p class="policy-date">Last updated December 16, 2026</p>
         </div>
       </header>
 
@@ -40,12 +40,16 @@
         <p>The app stores transactions, starting-budget settings, categories, and optional purchase photos in its private local storage. It does not provide accounts, cloud sync, advertising, analytics, or a way to share this data with the developer. App data and photos are excluded from Android cloud backups and device-to-device transfer.</p>
         <p>You may choose to select a purchase photo through Android's system image selector or take one through an external camera app. The app requests neither direct Camera nor media-library permission. Selected or captured images are resized and stored privately with the associated purchase.</p>
 
-        <h2>USD-to-JPY reference-rate requests</h2>
-        <p>Opening first-run setup may fetch a USD-to-JPY rate from Frankfurter at <code>https://api.frankfurter.dev</code>; later refreshes happen only when you choose them. The request does not include transactions, photos, or other ledger data. The service and its infrastructure providers may receive standard network information, such as your IP address, to operate that request.</p>
-        <p>Rates are fetched only while setup is open or after a direct refresh request; they are never refreshed in the background. They are reference rates only and may differ from rates offered by banks, cards, ATMs, or exchange counters.</p>
+        <h2>Exchange-rate requests</h2>
+        <p>During first-run setup or when you request a refresh, YenMeter can fetch a reference rate from your selected home currency to Japanese yen. The app sends the currency pair to Frankfurter at <code>https://api.frankfurter.dev</code> over HTTPS. The request contains no transactions, photos, or other ledger data. The service and its infrastructure providers may process standard network information, such as your IP address, to deliver the response.</p>
+        <p>YenMeter never refreshes rates in the background. Reference rates may differ from those offered by banks, cards, ATMs, or exchange counters.</p>
 
-        <h2>Your choices</h2>
-        <p>You may use the app without purchase photos or a rate. You can remove local app data through Android's app settings or by uninstalling the app.</p>
+        <h2>CSV exports</h2>
+        <p>If you export your purchase records as a CSV, YenMeter saves the file to the location you choose in Android's file picker. That can include a cloud storage provider if one is available in the picker. The CSV includes purchase details and omits photos and app settings.</p>
+
+        <h2>Data retention and deletion</h2>
+        <p>You may use the app without purchase photos or an exchange rate. YenMeter keeps trip data in its private storage until you delete it. <strong>Clear trip data</strong> in Trip Settings removes transactions, attached photos, and the starting budget. It keeps your exchange rate and category choices. To remove all private app data, clear the app's storage in Android settings or uninstall YenMeter.</p>
+        <p>Exported CSVs remain in the location you chose after you clear trip data, clear app storage, or uninstall YenMeter. Delete those files separately from the device or storage provider where you saved them.</p>
 
         <h2>Contact</h2>
         <p>For privacy questions or support, email <a href="mailto:support@cyansolutionsllc.com">support@cyansolutionsllc.com</a>.</p>
